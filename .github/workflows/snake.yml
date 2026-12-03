@@ -23,10 +23,15 @@ jobs:
             dist/github-snake.svg?color_snake=#0F766E&color_dots=#ebedf0,#a7d7d0,#5fb3a8,#1f8a7d,#0F766E
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#2DD4BF&color_dots=#161b22,#0f3d38,#11635b,#14897d,#2DD4BF
 
+      # Publish the SVGs to the "output" branch with plain git (no third-party action needed)
       - name: Publish to the output branch
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd dist
+          git init -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -m "Update contribution snake"
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
