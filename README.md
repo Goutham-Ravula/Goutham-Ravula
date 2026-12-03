@@ -25,11 +25,6 @@ class Goutham:
     role     = "Data Analyst"
     based_in = "Bangalore, India"          # open to remote
     toolkit  = ["Python", "SQL", "Power BI", "Tableau", "Excel"]
-    favourite_problems = [
-        "why customers leave",
-        "what customers buy together",
-        "where a supply chain leaks profit",
-    ]
 
     def approach(self):
         return "Start with the business question. End with a decision."
