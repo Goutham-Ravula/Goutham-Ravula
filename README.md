@@ -10,7 +10,7 @@
 
 <!-- Quick links -->
 <p align="center">
-  <a href="https://YOUR-SITE.netlify.app"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://[YOUR-SITE.netlify.app](https://gouthamravula-portfolio.netlify.app/#contact)"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/goutham-ravula/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:gouthamravula@gmail.com"><img src="https://img.shields.io/badge/Email-1C1C1A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=Goutham-Ravula&color=0F766E&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
