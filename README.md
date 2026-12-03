@@ -1,19 +1,19 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:2DD4BF&height=210&section=header&text=Goutham%20Ravula&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%C2%B7%20finding%20the%20story%20inside%20the%20numbers&descSize=18&descAlignY=58&animation=fadeIn" alt="Goutham Ravula, Data Analyst" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:134E4A,45:0D9488,100:22D3EE&height=210&section=header&text=Goutham%20Ravula&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Data%20Analyst%20%C2%B7%20finding%20the%20story%20inside%20the%20numbers&descSize=18&descAlignY=58&animation=fadeIn" alt="Goutham Ravula, Data Analyst" width="100%" />
 </p>
 
 <!-- Typing line -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3000&pause=1200&color=0F766E&center=true&vCenter=true&width=640&lines=Turning+raw+data+into+business+decisions;Python+%C2%B7+SQL+%C2%B7+Machine+Learning+%C2%B7+BI;Open+to+analyst+roles+in+Bangalore+%26+remote" alt="Turning raw data into business decisions" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3000&pause=1200&color=14B8A6&center=true&vCenter=true&width=640&lines=Turning+raw+data+into+business+decisions;Python+%C2%B7+SQL+%C2%B7+Machine+Learning+%C2%B7+BI;Open+to+analyst+roles+in+Bangalore+%26+remote" alt="Turning raw data into business decisions" />
 </p>
 
 <!-- Quick links -->
 <p align="center">
-  <a href="https://[YOUR-SITE.netlify.app](https://gouthamravula-portfolio.netlify.app/#contact)"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://gouthamravula-portfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-0D9488?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/goutham-ravula/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:gouthamravula@gmail.com"><img src="https://img.shields.io/badge/Email-1C1C1A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Goutham-Ravula&color=0F766E&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Goutham-Ravula&color=0D9488&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 <br />
@@ -25,6 +25,11 @@ class Goutham:
     role     = "Data Analyst"
     based_in = "Bangalore, India"          # open to remote
     toolkit  = ["Python", "SQL", "Power BI", "Tableau", "Excel"]
+    favourite_problems = [
+        "why customers leave",
+        "what customers buy together",
+        "where a supply chain leaks profit",
+    ]
 
     def approach(self):
         return "Start with the business question. End with a decision."
@@ -58,11 +63,11 @@ class Goutham:
 
 | | Project | The question | Key result |
 |:-:|---|---|:-:|
-| 🛒 | [**Market basket analysis**](https://github.com/Goutham-Ravula/market-basket-analysis) | Which groceries are bought together more often than chance? | ![](https://img.shields.io/badge/lift-1.65×-0F766E?style=flat-square) |
-| 📉 | [**Customer churn analysis**](https://github.com/Goutham-Ravula/churn-analysis) | Which telecom customers leave, and can we spot them early? | ![](https://img.shields.io/badge/accuracy-84%25-0F766E?style=flat-square) |
-| 🧩 | [**Customer segmentation**](https://github.com/Goutham-Ravula/customer-segmentation) | Can a new customer be placed in the right segment on day one? | ![](https://img.shields.io/badge/accuracy-91%25-0F766E?style=flat-square) |
-| 🚚 | [**Supply chain optimization**](https://github.com/Goutham-Ravula/supply-chain-optimization) | Why do deliveries run late, and what does it cost? | ![](https://img.shields.io/badge/profit_on_late_orders-54%25-0F766E?style=flat-square) |
-| ⚖️ | [**Weight class prediction**](https://github.com/Goutham-Ravula/weight_class_prediction) | How well do lifestyle habits predict weight category? | ![](https://img.shields.io/badge/accuracy-99%25-0F766E?style=flat-square) |
+| 🛒 | [**Market basket analysis**](https://github.com/Goutham-Ravula/market-basket-analysis) | Which groceries are bought together more often than chance? | ![](https://img.shields.io/badge/lift-1.65×-0D9488?style=flat-square) |
+| 📉 | [**Customer churn analysis**](https://github.com/Goutham-Ravula/churn-analysis) | Which telecom customers leave, and can we spot them early? | ![](https://img.shields.io/badge/accuracy-84%25-0D9488?style=flat-square) |
+| 🧩 | [**Customer segmentation**](https://github.com/Goutham-Ravula/customer-segmentation) | Can a new customer be placed in the right segment on day one? | ![](https://img.shields.io/badge/accuracy-91%25-0D9488?style=flat-square) |
+| 🚚 | [**Supply chain optimization**](https://github.com/Goutham-Ravula/supply-chain-optimization) | Why do deliveries run late, and what does it cost? | ![](https://img.shields.io/badge/profit_on_late_orders-54%25-0D9488?style=flat-square) |
+| ⚖️ | [**Weight class prediction**](https://github.com/Goutham-Ravula/weight_class_prediction) | How well do lifestyle habits predict weight category? | ![](https://img.shields.io/badge/accuracy-99%25-0D9488?style=flat-square) |
 
 <details>
 <summary><b>More projects</b></summary>
@@ -71,7 +76,7 @@ class Goutham:
 | | Project | What it is | |
 |:-:|---|---|:-:|
 | 📈 | [**Stock trend prediction app**](https://github.com/Goutham-Ravula/Stock-Trend-Prediction) | A live Streamlit app: enter any ticker, get trend, volatility and a model | [![](https://img.shields.io/badge/try_it-live-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://goutham-ravula-stock-prediction-project.streamlit.app/) |
-| 📰 | [**Fake news detection**](https://github.com/Goutham-Ravula/Fake_news_detection) | Classifying real vs fabricated articles from their text alone | ![](https://img.shields.io/badge/accuracy-99.5%25-0F766E?style=flat-square) |
+| 📰 | [**Fake news detection**](https://github.com/Goutham-Ravula/Fake_news_detection) | Classifying real vs fabricated articles from their text alone | ![](https://img.shields.io/badge/accuracy-99.5%25-0D9488?style=flat-square) |
 
 </details>
 
@@ -85,7 +90,7 @@ flowchart LR
     C --> M["🤖 Model & test"]
     M --> I["💡 Insight"]
     I --> D["✅ Decision"]
-    classDef step fill:#0F766E,stroke:#0F766E,color:#ffffff
+    classDef step fill:#0D9488,stroke:#14B8A6,color:#ffffff
     class Q,C,M,I,D step
 ```
 
@@ -94,8 +99,8 @@ flowchart LR
 ## 📈 GitHub at a glance
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Goutham-Ravula&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=0F766E&text_color=8b949e" alt="Top languages" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=Goutham-Ravula&hide_border=true&background=00000000&ring=0F766E&fire=2DD4BF&currStreakLabel=0F766E&currStreakNum=8b949e&sideNums=8b949e&sideLabels=8b949e&dates=8b949e&stroke=8b949e40" alt="GitHub streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Goutham-Ravula&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=14B8A6&text_color=8b949e" alt="Top languages" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=Goutham-Ravula&hide_border=true&background=00000000&ring=14B8A6&fire=F59E0B&currStreakLabel=14B8A6&currStreakNum=8b949e&sideNums=8b949e&sideLabels=8b949e&dates=8b949e&stroke=8b949e40" alt="GitHub streak" />
 </p>
 
 <!-- Contribution snake: generated daily by .github/workflows/snake.yml -->
@@ -109,5 +114,5 @@ flowchart LR
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2DD4BF,100:0F766E&height=120&section=footer" alt="" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,55:0D9488,100:134E4A&height=120&section=footer" alt="" width="100%" />
 </p>
