@@ -20,15 +20,18 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?color_snake=#0F766E&color_dots=#ebedf0,#a7d7d0,#5fb3a8,#1f8a7d,#0F766E
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#2DD4BF&color_dots=#161b22,#0f3d38,#11635b,#14897d,#2DD4BF
+            dist/github-snake.svg?color_snake=#F59E0B&color_dots=#ebedf0,#99F6E4,#2DD4BF,#0D9488,#115E59
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#F59E0B&color_dots=#161b22,#134E4A,#0F766E,#14B8A6,#5EEAD4
 
-      # Publish the SVGs to the "output" branch with plain git (no third-party action needed)
+      # The snake step creates dist/ as a different system user, so copy the files
+      # into a fresh folder this job owns before publishing them with plain git.
       - name: Publish to the output branch
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          cd dist
+          mkdir -p publish
+          cp dist/*.svg publish/
+          cd publish
           git init -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
